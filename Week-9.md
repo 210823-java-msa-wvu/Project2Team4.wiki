@@ -16,6 +16,14 @@ Robert: Yesterday: Studied a little bit Today: Study Spring, Work on Project Roa
 
 Wednesday:
 
+Yousef: Yesterday: Spring Today: Work on Project 2 and MicroServices Roadblocks: Procrastination
+
+David: Yesterday: Worked on Angular and Spring on Project 2 Today: Work on front end and back end for crud methods Roadblocks: Post or Get requests getting 404 responses
+
+Robert: Yesterday: Studied for QC and worked on portfolio Today: Work on front end of project 2 Roadblocks: Understanding angular 
+
+Thursday:
+
 Yousef: Yesterday: Today: Roadblocks:
 
 David: Yesterday: Today: Roadblocks: 
