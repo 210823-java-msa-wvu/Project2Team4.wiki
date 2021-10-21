@@ -24,6 +24,14 @@ Robert: Yesterday: Studied for QC and worked on portfolio Today: Work on front e
 
 Thursday:
 
+Yousef: Yesterday: Went over microservices Today: work on project Roadblocks: procrastination
+
+David: Yesterday: worked on the project Today: Work on project Roadblocks: Drink more water
+
+Robert: Yesterday: Finished up the revision to the portfolio Today: Working on the Front End of project 1 Roadblocks: Understanding Angular
+
+Friday:
+
 Yousef: Yesterday: Today: Roadblocks:
 
 David: Yesterday: Today: Roadblocks: 
