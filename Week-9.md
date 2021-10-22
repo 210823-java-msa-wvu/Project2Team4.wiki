@@ -32,8 +32,8 @@ Robert: Yesterday: Finished up the revision to the portfolio Today: Working on t
 
 Friday:
 
-Yousef: Yesterday: Today: Roadblocks:
+Yousef: Yesterday: tried to do project Today: work on the project Roadblocks: not sure what to do for the project
 
-David: Yesterday: Today: Roadblocks: 
+David: Yesterday: worked on project Today: Work on project/get login working Roadblocks: behind on microservices
 
-Robert: Yesterday: Today: Roadblocks: 
+Robert: Yesterday: worked on project Today: work on project front end Roadblocks: still struggling with angular
