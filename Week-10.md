@@ -8,11 +8,11 @@ Robert: Yesterday: Worked on Login Function Today: Work on project Roadblocks: L
 
 Tuesday:
 
-Yousef: Yesterday: Today: Roadblocks:
+Yousef: Yesterday: Worked on Project Today: Work on EC2, JWT, Jenkins Roadblocks: Finishing the project
 
-David: Yesterday: Today: Roadblocks: 
+David: Yesterday: worked on adding song function Today: finish adding song function and liking Roadblocks: Song Functions
 
-Robert: Yesterday: Today: Roadblocks: 
+Robert: Yesterday: Worked on Login and registration functions Today: Finish up Registration function and work on designing the homepages Roadblocks: Time 
 
 Wednesday:
 
